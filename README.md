@@ -1,1 +1,1 @@
-# -Ingliz-Tili-Lug-ati-
+# -Ingliz-Tili-Lug'ati-ai
